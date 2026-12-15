@@ -82,9 +82,9 @@ Create and customize PMD XML rulesets without manually editing XML. Choose suppo
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Rishabhpatel803&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Rishabhpatel803&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default">
-  <img height="180" alt="Rishabh's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Rishabhpatel803&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Rishabhpatel803&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Rishabhpatel803&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default">
+  <img height="180" alt="Rishabh's GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=Rishabhpatel803&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default">
 </picture>
 
 <picture>
@@ -94,9 +94,9 @@ Create and customize PMD XML rulesets without manually editing XML. Choose suppo
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabhpatel803&layout=compact&langs_count=8&hide_border=true&theme=github_dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabhpatel803&layout=compact&langs_count=8&hide_border=true&theme=default">
-  <img height="180" alt="Most used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabhpatel803&layout=compact&langs_count=8&hide_border=true&theme=default">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Rishabhpatel803&layout=compact&langs_count=8&hide_border=true&theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Rishabhpatel803&layout=compact&langs_count=8&hide_border=true&theme=default">
+  <img height="180" alt="Most used programming languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rishabhpatel803&layout=compact&langs_count=8&hide_border=true&theme=default">
 </picture>
 
 <picture>
