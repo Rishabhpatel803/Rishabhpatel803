@@ -1,59 +1,81 @@
-<h1 align="center">Hi 👋, I'm Rishabh Patel</h1>
-<h3 align="center">Salesforce Developer at Cognizant🌟.</h3>
+<div align="center">
 
-<br>
+# Rishabh Patel
 
-<p align="right"> <h3>Profile Views :-</h3> <img src="https://komarev.com/ghpvc/?username=rishabhpatel803&label=Profile%20views&color=0e75b6&style=flat"
-    alt="rishabhpatel803" /> 
-  </p>
+### Salesforce Developer · Technical Consultant · Team Lead
 
-<br>
+Building scalable Salesforce solutions across development, analytics, integrations and delivery.
 
-<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="rishabhpatel803" /></p>
+[LinkedIn](https://www.linkedin.com/in/rishabh-patel-9333bb1a3/) · [Email](mailto:rockrishabh456@gmail.com) · [GitHub](https://github.com/Rishabhpatel803)
 
+![Profile views](https://komarev.com/ghpvc/?username=Rishabhpatel803&style=flat&color=0969da)
 
-- 🌱 I’m currently learning Cloud Computing and have a keen interest in Information Security
+</div>
 
-- 📫 How to reach me **ris112941@gmail.com**
+---
 
-- ⚡ Fun fact :- food and travel are the reasons to live.
+## About
 
-<br>
+Salesforce professional with **4+ years of experience** delivering enterprise CRM solutions, technical designs and development initiatives. Experienced in translating business requirements into scalable implementations, collaborating with architects and stakeholders, and supporting delivery across the Salesforce lifecycle.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/rishabh-patel-9333bb1a3/" target="blank"><img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="rishabh patel" height="30" width="40" /></a>
-  <a href="https://www.hackerrank.com/lucious_1" target="blank"><img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-      alt="rishabhpatel" height="30" width="40" /></a>
-</p>
+- Salesforce development with **Apex, Triggers, Flows and Lightning Web Components**.
+- Analytics and incentive compensation solutions using **CRM Analytics, Sales Planning and Salesforce Spiff**.
+- API-based integrations and hands-on **MCP integrations** connecting Salesforce with external tools and services.
+- CI/CD and release delivery using **GitHub, FlexDeploy, Copado and AutoRABIT**.
+- Enterprise Salesforce support, data access and security administration for environments with **500+ users**.
 
-<br>
+## Technical Skills
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg"
-      alt="android" width="40" height="40" /> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40"
-      height="40" /> </a>
-    <a href="https://kotlinlang.org" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40" />
-  </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
-      alt="mysql" width="40" height="40" /> </p>
-
-<br>
-
-## Github Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=rishabhpatel803&&show_icons=true&count_private=true&theme=github_dark">|<img src="https://github-readme-streak-stats.herokuapp.com/?user=rishabhpatel803&theme=blueberry_duo"/>
+| Area | Technologies |
 |---|---|
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabhpatel803&layout=compact&theme=github_dark"/>|
+| Salesforce Development | Apex, Apex Triggers, Batch Apex, Flows, Lightning Web Components (LWC), SOQL, SOSL |
+| Salesforce Products | Sales Cloud, Service Cloud, Health Cloud, CRM Analytics, Sales Planning, Salesforce Spiff |
+| Integration & APIs | REST, SOAP, JSON, XML, MCP, Groovy |
+| DevOps & Quality | Git, GitHub, FlexDeploy, Copado, AutoRABIT, CI/CD, SonarQube, Jira |
+| Architecture & Delivery | Technical solution design, data modelling, integration approaches, release management, code reviews, unit testing |
+| Security & Administration | Profiles, permission sets, roles, sharing, user access, data loads, troubleshooting |
 
+## Featured Project
 
+### [SF RuleStudio](https://github.com/Rishabhpatel803/sf-rulestudio)
 
-------------------------------------------------------------------------------------------------------------------------------------------
-[Rishabh Patel](https://github.com/Rishabhpatel803)
+**A browser-based Salesforce PMD ruleset builder.**
+
+Create and customize PMD XML rulesets without manually editing XML. Select supported rule categories, configure priorities and properties, and export a ruleset for your Salesforce code-quality workflow.
+
+- Configure Apex, Visualforce and HTML rules.
+- Review and customize rule priorities and properties.
+- Export PMD ruleset XML.
+- Published with GitHub Pages.
+
+**[Open SF RuleStudio](https://rishabhpatel803.github.io/sf-rulestudio/)** · **[View source](https://github.com/Rishabhpatel803/sf-rulestudio)**
+
+## Certifications
+
+- Salesforce Certified Platform Developer I
+- Salesforce Certified Platform Developer II
+- Salesforce Certified Administrator
+- Salesforce Certified Advanced Administrator
+- Salesforce Certified Platform App Builder
+- Salesforce Platform Development Lifecycle and Deployment Architect
+- Salesforce CRM Analytics and Einstein Discovery Consultant
+- Salesforce Certified Associate
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rishabhpatel803&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=Rishabhpatel803&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabhpatel803&layout=compact&hide_border=true" alt="Top languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+*Always learning, building and improving in the Salesforce ecosystem.*
+
+</div>
